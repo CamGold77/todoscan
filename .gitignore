@@ -1,0 +1,4 @@
+/todoscan
+/dist/
+*.test
+*.out
